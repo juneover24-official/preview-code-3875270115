@@ -1,0 +1,103 @@
+{
+  "qq_number": "3875270115",
+  "group_number": "1060474210",
+  "updated_at": "2026-04-23T15:52:37.026683",
+  "skins": [
+    {
+      "name": "Lu-雙子薄內脆彩",
+      "file": "Lu-雙子薄內脆融.bdi",
+      "thumb": "Lu-雙子薄內脆融.bdi_py_26_light_thumb.png",
+      "full": "Lu-雙子薄內脆融.bdi_py_26_light.png"
+    },
+    {
+      "name": "Lu-雙子薄內闷彩",
+      "file": "Lu-雙子薄內闷彩.bdi",
+      "thumb": "Lu-雙子薄內闷彩.bdi_py_26_light_thumb.png",
+      "full": "Lu-雙子薄內闷彩.bdi_py_26_light.png"
+    },
+    {
+      "name": "Lu-雙子薄內闷彩",
+      "file": "Lu-雙子薄內闷融.bdi",
+      "thumb": "Lu-雙子薄內闷融.bdi_py_26_light_thumb.png",
+      "full": "Lu-雙子薄內闷融.bdi_py_26_light.png"
+    },
+    {
+      "name": "Lu-雙子薄內脆彩",
+      "file": "Lu-雙子薄內脆彩.bdi",
+      "thumb": "Lu-雙子薄內脆彩.bdi_py_26_light_thumb.png",
+      "full": "Lu-雙子薄內脆彩.bdi_py_26_light.png"
+    },
+    {
+      "name": "Lu-嬰兒床 闷融",
+      "file": "Lu-嬰兒床闷融.bdi",
+      "thumb": "Lu-嬰兒床闷融.bdi_py_26_light_thumb.png",
+      "full": "Lu-嬰兒床闷融.bdi_py_26_light.png"
+    },
+    {
+      "name": "Lu-嬰兒床 闷彩",
+      "file": "Lu-嬰兒床闷彩.bdi",
+      "thumb": "Lu-嬰兒床闷彩.bdi_py_26_light_thumb.png",
+      "full": "Lu-嬰兒床闷彩.bdi_py_26_light.png"
+    },
+    {
+      "name": "Lu-嬰兒床 闷彩",
+      "file": "Lu-嬰兒床脆彩.bdi",
+      "thumb": "Lu-嬰兒床脆彩.bdi_py_26_light_thumb.png",
+      "full": "Lu-嬰兒床脆彩.bdi_py_26_light.png"
+    },
+    {
+      "name": "Lu-嬰兒床 闷融",
+      "file": "Lu-嬰兒床脆融.bdi",
+      "thumb": "Lu-嬰兒床脆融.bdi_py_26_light_thumb.png",
+      "full": "Lu-嬰兒床脆融.bdi_py_26_light.png"
+    },
+    {
+      "name": "Lu-雙子薄內闷彩",
+      "file": "Lu-雙子薄內闷融.bds",
+      "thumb": "Lu-雙子薄內闷融.bds_py_26_light_thumb.png",
+      "full": "Lu-雙子薄內闷融.bds_py_26_light.png"
+    },
+    {
+      "name": "Lu-雙子薄內脆彩",
+      "file": "Lu-雙子薄內脆融.bds",
+      "thumb": "Lu-雙子薄內脆融.bds_py_26_light_thumb.png",
+      "full": "Lu-雙子薄內脆融.bds_py_26_light.png"
+    },
+    {
+      "name": "Lu-嬰兒床 闷融",
+      "file": "Lu-嬰兒床脆融.bds",
+      "thumb": "Lu-嬰兒床脆融.bds_py_26_light_thumb.png",
+      "full": "Lu-嬰兒床脆融.bds_py_26_light.png"
+    },
+    {
+      "name": "Lu-雙子薄內闷彩",
+      "file": "Lu-雙子薄內闷彩.bds",
+      "thumb": "Lu-雙子薄內闷彩.bds_py_26_light_thumb.png",
+      "full": "Lu-雙子薄內闷彩.bds_py_26_light.png"
+    },
+    {
+      "name": "Lu-嬰兒床 闷融",
+      "file": "Lu-嬰兒床闷融.bds",
+      "thumb": "Lu-嬰兒床闷融.bds_py_26_light_thumb.png",
+      "full": "Lu-嬰兒床闷融.bds_py_26_light.png"
+    },
+    {
+      "name": "Lu-雙子薄內脆彩",
+      "file": "Lu-雙子薄內脆彩.bds",
+      "thumb": "Lu-雙子薄內脆彩.bds_py_26_light_thumb.png",
+      "full": "Lu-雙子薄內脆彩.bds_py_26_light.png"
+    },
+    {
+      "name": "Lu-嬰兒床 闷彩",
+      "file": "Lu-嬰兒床闷彩.bds",
+      "thumb": "Lu-嬰兒床闷彩.bds_py_26_light_thumb.png",
+      "full": "Lu-嬰兒床闷彩.bds_py_26_light.png"
+    },
+    {
+      "name": "Lu-嬰兒床 闷彩",
+      "file": "Lu-嬰兒床脆彩.bds",
+      "thumb": "Lu-嬰兒床脆彩.bds_py_26_light_thumb.png",
+      "full": "Lu-嬰兒床脆彩.bds_py_26_light.png"
+    }
+  ]
+}
